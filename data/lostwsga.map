@@ -1,0 +1,6 @@
+# The Lost World (lostwsga, Model 3 Step 1.5): what the translator is told about its program
+idle 1182a0
+idle 11837c
+# As a trigger is pulled the game lights the whole picture up for two frames, for the cabinet's guns to see it by. The Wii's pointer needs no such light
+patch c718 4186001c 60000000
+patch c72c 41860008 60000000

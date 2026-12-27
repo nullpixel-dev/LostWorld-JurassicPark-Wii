@@ -1,0 +1,22 @@
+# built, or made by setup.sh from your own ROMs
+build/
+work/
+__pycache__/
+*.o
+*.d
+*.elf
+*.dol
+# never commit the game's data, or anything made from it
+gen/
+rom/
+roms/
+*.pak
+*.raw
+*.bin
+*.lst
+*.zip
+*.7z
+*.nv
+*.log
+*.wav
+.DS_Store
