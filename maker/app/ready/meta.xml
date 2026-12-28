@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>The Lost World</name>
+  <coder>nullpixel-dev</coder>
+  <version>1.0</version>
+  <short_description>Arcade light gun game, made from your own ROM</short_description>
+  <long_description>Made by Lost World Maker. Needs cps2/lostwsga/lostwsga.pak on the same SD card or USB stick.
+
+Point the Wii Remote at the TV and shoot. Hold HOME for three seconds to leave.</long_description>
+  <ahb_access/>
+</app>

@@ -6,7 +6,11 @@ On a real Wii, over 26,400 frames of play and menus, a frame took 8.5 ms on aver
 
 **There is no game data here.** You need your own ROM set (MAME's `lostwsga`). Nothing made from the ROMs is here either: no translated code, no pictures, no sounds.
 
-## Build
+## The easy way
+
+**Lost World Maker** is an app for Windows, Mac and Linux that does all of the building for you. Give it your ROM and your SD card or USB stick. Get it from [Releases](../../releases). Its source is in [`maker/`](maker).
+
+## Build it yourself
 
 You need:
 
@@ -89,6 +93,8 @@ The files in `machine/` have no Wii code in them, so they are the ones to read f
 * **Tommy McLeroy**, spelunkomp and [cps2recomp](https://github.com/tmcleroy/cps2recomp) (GPL-3.0-only): the 68000 and its translator.
 * **Yann Collet**, LZ4: the block format the ROMs are packed in. The packer and unpacker are our own.
 * **devkitPro**: devkitPPC, libogc and libfat.
+* **fail0verflow**, [The Homebrew Channel](https://github.com/fail0verflow/hbc) (GPL-2.0-or-later): the tools the Wii Menu channel's layout was made with, its empty ticket and title data, and its start-up code.
+* Inside the app: **[Zig](https://ziglang.org)** (MIT), with parts of LLVM and musl, as the compiler; **[Python](https://www.python.org)** and Tcl/Tk, as built by [python-build-standalone](https://github.com/astral-sh/python-build-standalone); **[tkinterdnd2](https://github.com/Eliav2/tkinterdnd2)** (MIT) for dropping files on the window. Each comes with its own licence.
 
 The code is GPL-3.0-only, see `LICENSE`. The notices of the other projects are in `LICENSES/`. Put together with AI help.
 

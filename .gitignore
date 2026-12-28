@@ -20,3 +20,18 @@ roms/
 *.log
 *.wav
 .DS_Store
+# the app: what maker/make.sh makes
+maker/tmp/
+maker/channel/b/
+maker/app/src/
+maker/app/LICENSE.txt
+maker/app/LICENSES/
+maker/app/ready/base.dol
+maker/app/ready/channel/
+maker/pack/*.exe
+maker/pack/pack-*
+maker/pack/grab-*
+maker/Lost World Maker*
+*.wad
+# the channel's first code: ours to give, unlike the others of its kind
+!maker/pack/parts/boot3400.bin

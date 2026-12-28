@@ -1,0 +1,9 @@
+jp=The Lost World
+en=The Lost World
+de=The Lost World
+fr=The Lost World
+sp=The Lost World
+it=The Lost World
+nl=The Lost World
+cn=The Lost World
+ko=The Lost World
